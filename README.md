@@ -16,6 +16,14 @@ Hands-on labs and projects from the 6-month **AI/ML Student Training Program (ST
 
 ---
 
+## Repository Overview
+
+<div align="center">
+  <img src="assets/repo-insights.svg" alt="Notebooks per Module and Most Used Libraries" width="100%" />
+</div>
+
+---
+
 ## Curriculum
 
 <details open>
