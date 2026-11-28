@@ -23,10 +23,10 @@ Hands-on labs and projects from the 6-month **AI/ML Student Training Program (ST
 
 | Notebook | Topic |
 | :--- | :--- |
-| [Lab 1: Features](AIML_Module_01_Lab_01_Features.ipynb) | Text & handwritten digit feature extraction |
-| [Lab 2: ML Terms & Metrics](AIML_Module_1_Lab_2_Machine_Learning_terms_and_metrics.ipynb) | Evaluation and classification metrics |
-| [Lab 3: Data Augmentation](AIML_Module_01_Lab_03_Data_Augmentation.ipynb) | Augmentation concepts and techniques |
-| [Lab 4: Linear Algebra](AIML_Module_01_Lab_04_Transforming_data_using_linear_algebra.ipynb) | Matrix transformations and basis vectors |
+| [Lab 1: Features](Module-01/AIML_Module_01_Lab_01_Features.ipynb) | Text & handwritten digit feature extraction |
+| [Lab 2: ML Terms & Metrics](Module-01/AIML_Module_1_Lab_2_Machine_Learning_terms_and_metrics.ipynb) | Evaluation and classification metrics |
+| [Lab 3: Data Augmentation](Module-01/AIML_Module_01_Lab_03_Data_Augmentation.ipynb) | Augmentation concepts and techniques |
+| [Lab 4: Linear Algebra](Module-01/AIML_Module_01_Lab_04_Transforming_data_using_linear_algebra.ipynb) | Matrix transformations and basis vectors |
 
 </details>
 
@@ -35,11 +35,11 @@ Hands-on labs and projects from the 6-month **AI/ML Student Training Program (ST
 
 | Notebook | Topic |
 | :--- | :--- |
-| [Lab 1: Basic Plots](AIML_Module_02_Lab_01_Basic_Plots.ipynb) | Exploratory data visualization |
-| [Lab 2: PCA](AIML_Module_2_Lab2_Principal_Components_Analysis_%28PCA%29.ipynb) | Step-by-step Principal Components Analysis |
-| [Lab 3: Manifold Learning](AIML_Module_2_Lab_3_Manifold_Learning_Methods.ipynb) | Non-linear dimensionality reduction & ISOMAP |
-| [Lab 4: t-SNE](AIML_Module_2_Lab_4_t_SNE.ipynb) | t-Distributed Stochastic Neighbor Embedding |
-| [Project: Data Exploration](STP_Project_Module_2.ipynb) | Acquisition, feature engineering & visualization |
+| [Lab 1: Basic Plots](Module-02/AIML_Module_02_Lab_01_Basic_Plots.ipynb) | Exploratory data visualization |
+| [Lab 2: PCA](Module-02/AIML_Module_2_Lab2_Principal_Components_Analysis_%28PCA%29.ipynb) | Step-by-step Principal Components Analysis |
+| [Lab 3: Manifold Learning](Module-02/AIML_Module_2_Lab_3_Manifold_Learning_Methods.ipynb) | Non-linear dimensionality reduction & ISOMAP |
+| [Lab 4: t-SNE](Module-02/AIML_Module_2_Lab_4_t_SNE.ipynb) | t-Distributed Stochastic Neighbor Embedding |
+| [Project: Data Exploration](Module-02/STP_Project_Module_2.ipynb) | Acquisition, feature engineering & visualization |
 
 </details>
 
@@ -48,10 +48,10 @@ Hands-on labs and projects from the 6-month **AI/ML Student Training Program (ST
 
 | Notebook | Topic |
 | :--- | :--- |
-| [Lab 1: Distance Metrics & KNN](AIML_Module_3_Lab_1_Understanding_Distance_metrics_and_Introduction_to_KNN.ipynb) | Distance metrics and KNN fundamentals |
-| [Lab 2: KNN from Scratch](STP_Module_3_Lab_2_Implementing_KNN_from_scratch_and_visualize_Algorithm_performance_by_Om_Kathalkar.ipynb) | Custom KNN & performance visualization |
-| [Lab 3: KNN Text Classification](AIML_Module_3_Lab_3_Using_KNN_for_Text_Classification.ipynb) | Applying KNN to text data |
-| [Project: Diabetes Classification](AIML_Training_Program_Module_3_project_.ipynb) | Binary classification, K-tuning & feature scaling |
+| [Lab 1: Distance Metrics & KNN](Module-03/AIML_Module_3_Lab_1_Understanding_Distance_metrics_and_Introduction_to_KNN.ipynb) | Distance metrics and KNN fundamentals |
+| [Lab 2: KNN from Scratch](Module-03/STP_Module_3_Lab_2_Implementing_KNN_from_scratch_and_visualize_Algorithm_performance_by_Om_Kathalkar.ipynb) | Custom KNN & performance visualization |
+| [Lab 3: KNN Text Classification](Module-03/AIML_Module_3_Lab_3_Using_KNN_for_Text_Classification.ipynb) | Applying KNN to text data |
+| [Project: Diabetes Classification](Module-03/AIML_Training_Program_Module_3_project_.ipynb) | Binary classification, K-tuning & feature scaling |
 
 </details>
 
@@ -60,10 +60,10 @@ Hands-on labs and projects from the 6-month **AI/ML Student Training Program (ST
 
 | Notebook | Topic |
 | :--- | :--- |
-| [Lab 1: Perceptron](STP_Module_4_Lab_1_Perceptron_and_Gradient_Descent_%281%29.ipynb) | Perceptron algorithm fundamentals |
-| [Lab 2: Intro to Gradient Descent](AIML_Module_4_Lab_2_Introduction_to_Gradient_Descent.ipynb) | Overview and mechanics of gradient descent |
-| [Lab 3: Gradient Descent](AIML__Module4_Lab_3_Gradient_Descent.ipynb) | Gradient-based optimization deep dive |
-| [Project: Linear Classifiers](AIML_Module_4_Project.ipynb) | Linear classifiers and heuristic Perceptron |
+| [Lab 1: Perceptron](Module-04/STP_Module_4_Lab_1_Perceptron_and_Gradient_Descent_%281%29.ipynb) | Perceptron algorithm fundamentals |
+| [Lab 2: Intro to Gradient Descent](Module-04/AIML_Module_4_Lab_2_Introduction_to_Gradient_Descent.ipynb) | Overview and mechanics of gradient descent |
+| [Lab 3: Gradient Descent](Module-04/AIML__Module4_Lab_3_Gradient_Descent.ipynb) | Gradient-based optimization deep dive |
+| [Project: Linear Classifiers](Module-04/AIML_Module_4_Project.ipynb) | Linear classifiers and heuristic Perceptron |
 
 </details>
 
@@ -72,10 +72,10 @@ Hands-on labs and projects from the 6-month **AI/ML Student Training Program (ST
 
 | Notebook | Topic |
 | :--- | :--- |
-| [Lab 1: Linear & Polynomial Regression](AIML_Module_5_Lab_1_Linear_Regression%2C_MSE_and_Polynomial_Regression.ipynb) | Linear regression, MSE & polynomial fitting |
-| [Lab 2: Loss Functions](AIML_Module_5_Lab_2_Loss_Functions.ipynb) | Comparing regression loss functions |
-| [Lab 3: Clustering](AIML_Module_5_Lab_3_Clustering.ipynb) | Unsupervised clustering and K-Means |
-| [Project: COVID Regression](AIML_Module_5_project.ipynb) | Regression analysis on a COVID dataset |
+| [Lab 1: Linear & Polynomial Regression](Module-05/AIML_Module_5_Lab_1_Linear_Regression%2C_MSE_and_Polynomial_Regression.ipynb) | Linear regression, MSE & polynomial fitting |
+| [Lab 2: Loss Functions](Module-05/AIML_Module_5_Lab_2_Loss_Functions.ipynb) | Comparing regression loss functions |
+| [Lab 3: Clustering](Module-05/AIML_Module_5_Lab_3_Clustering.ipynb) | Unsupervised clustering and K-Means |
+| [Project: COVID Regression](Module-05/AIML_Module_5_project.ipynb) | Regression analysis on a COVID dataset |
 
 </details>
 
@@ -84,11 +84,11 @@ Hands-on labs and projects from the 6-month **AI/ML Student Training Program (ST
 
 | Notebook | Topic |
 | :--- | :--- |
-| [Lab 1: Forward & Backprop](AIML_Module_6_Lab_1.ipynb) | Forward and backward passes from scratch |
-| [Lab 2: Neural Network Breakdown](AIML_Module_6_Lab_2.ipynb) | Neural network structure and components |
-| [Lab 3: Probabilistic ML & Conv Ops](AIML_Module_6__Lab_3.ipynb) | Probabilistic models and convolutions |
-| [Lab 4: Mixture Models](AIML_Feb_2026_Module_6__Lab_4.ipynb) | Bayesian ML and probabilistic mixture models |
-| [Project: COVID Regression](AIM_Module_6_Project.ipynb) | Regression analysis on a COVID dataset |
+| [Lab 1: Forward & Backprop](Module-06/AIML_Module_6_Lab_1.ipynb) | Forward and backward passes from scratch |
+| [Lab 2: Neural Network Breakdown](Module-06/AIML_Module_6_Lab_2.ipynb) | Neural network structure and components |
+| [Lab 3: Probabilistic ML & Conv Ops](Module-06/AIML_Module_6__Lab_3.ipynb) | Probabilistic models and convolutions |
+| [Lab 4: Mixture Models](Module-06/AIML_Feb_2026_Module_6__Lab_4.ipynb) | Bayesian ML and probabilistic mixture models |
+| [Project: COVID Regression](Module-06/AIM_Module_6_Project.ipynb) | Regression analysis on a COVID dataset |
 
 </details>
 
