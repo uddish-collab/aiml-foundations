@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://www.iiit.ac.in/">
-  <img src="assets/iiith-logo.png" alt="IIIT Hyderabad" height="90" />
+  <img src="assets/iiith-logo.png" alt="IIIT Hyderabad" height="140" />
 </a>
 
 # AIML Foundations
