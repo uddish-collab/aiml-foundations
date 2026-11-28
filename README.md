@@ -1,3 +1,9 @@
+<div align="center">
+
+<a href="https://www.iiit.ac.in/">
+  <img src="assets/iiith-logo.png" alt="IIIT Hyderabad" height="90" />
+</a>
+
 # AIML Foundations
 
 Hands-on labs and projects from the 6-month **AI/ML Student Training Program (STP)**, covering feature engineering, dimensionality reduction, classical ML, neural networks, and probabilistic models.
@@ -6,24 +12,7 @@ Hands-on labs and projects from the 6-month **AI/ML Student Training Program (ST
 [![Jupyter](https://img.shields.io/badge/Jupyter-26_Notebooks-F37626?style=flat&logo=jupyter&logoColor=white)](https://jupyter.org/)
 [![Open In Colab](https://img.shields.io/badge/Colab-Ready-F9AB00?style=flat&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/uddish-collab/aiml-foundations)
 
-<p align="left">
-  <a href="https://www.iiit.ac.in/"><img src="assets/iiith-logo.png" alt="IIIT Hyderabad" height="38" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://ihub-data.iiit.ac.in/"><img src="assets/ihub-logo.png" alt="iHub-Data IIIT Hyderabad" height="38" /></a>
-</p>
-
----
-
-## Learning Path
-
-```mermaid
-flowchart LR
-    M1["1. Features & Linear Algebra"] --> M2["2. Visualization & Dim. Reduction"]
-    M2 --> M3["3. Classification & KNN"]
-    M3 --> M4["4. Perceptron & Gradient Descent"]
-    M4 --> M5["5. Regression & Clustering"]
-    M5 --> M6["6. Neural Nets & Probabilistic ML"]
-```
+</div>
 
 ---
 
@@ -114,3 +103,21 @@ git clone https://github.com/uddish-collab/aiml-foundations.git
 cd aiml-foundations
 jupyter notebook
 ```
+
+---
+
+## About the Program
+
+<table>
+  <tr>
+    <td width="220" align="center" valign="middle">
+      <a href="https://ihub-data.iiit.ac.in/">
+        <img src="assets/ihub-logo.webp" alt="iHub-Data IIIT Hyderabad" width="190" />
+      </a>
+    </td>
+    <td valign="middle">
+      <strong>iHub-Data &times; IIIT Hyderabad — Student Training Program (STP)</strong><br /><br />
+      <strong>iHub-Data</strong> is the Technology Innovation Hub at the International Institute of Information Technology, Hyderabad (<a href="https://www.iiit.ac.in/">IIIT-H</a>). In collaboration with IIIT-H faculty and mentors, iHub-Data runs the intensive <strong>24-week (6-month) AI/ML Student Training Program</strong>—a hybrid coursework track designed to bridge academic foundations and real-world machine learning through weekly coding labs, evaluations, and hands-on projects.
+    </td>
+  </tr>
+</table>
