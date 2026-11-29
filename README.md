@@ -29,74 +29,74 @@ Hands-on labs and projects from the 6-month **AI/ML Student Training Program (ST
 <details open>
 <summary><strong>Module 1 — Features, Metrics & Linear Algebra</strong> (4 Labs)</summary>
 
-| Notebook | Topic |
-| :--- | :--- |
-| [Lab 1: Features](Module-01/AIML_Module_01_Lab_01_Features.ipynb) | Text & handwritten digit feature extraction |
-| [Lab 2: ML Terms & Metrics](Module-01/AIML_Module_1_Lab_2_Machine_Learning_terms_and_metrics.ipynb) | Evaluation and classification metrics |
-| [Lab 3: Data Augmentation](Module-01/AIML_Module_01_Lab_03_Data_Augmentation.ipynb) | Augmentation concepts and techniques |
-| [Lab 4: Linear Algebra](Module-01/AIML_Module_01_Lab_04_Transforming_data_using_linear_algebra.ipynb) | Matrix transformations and basis vectors |
+| Notebook | Topic | Colab |
+| :--- | :--- | :---: |
+| [Lab 1: Features](Module-01/AIML_Module_01_Lab_01_Features.ipynb) | Text & handwritten digit feature extraction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-01/AIML_Module_01_Lab_01_Features.ipynb) |
+| [Lab 2: ML Terms & Metrics](Module-01/AIML_Module_1_Lab_2_Machine_Learning_terms_and_metrics.ipynb) | Evaluation and classification metrics | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-01/AIML_Module_1_Lab_2_Machine_Learning_terms_and_metrics.ipynb) |
+| [Lab 3: Data Augmentation](Module-01/AIML_Module_01_Lab_03_Data_Augmentation.ipynb) | Augmentation concepts and techniques | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-01/AIML_Module_01_Lab_03_Data_Augmentation.ipynb) |
+| [Lab 4: Linear Algebra](Module-01/AIML_Module_01_Lab_04_Transforming_data_using_linear_algebra.ipynb) | Matrix transformations and basis vectors | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-01/AIML_Module_01_Lab_04_Transforming_data_using_linear_algebra.ipynb) |
 
 </details>
 
 <details>
 <summary><strong>Module 2 — Visualization & Dimensionality Reduction</strong> (4 Labs, 1 Project)</summary>
 
-| Notebook | Topic |
-| :--- | :--- |
-| [Lab 1: Basic Plots](Module-02/AIML_Module_02_Lab_01_Basic_Plots.ipynb) | Exploratory data visualization |
-| [Lab 2: PCA](Module-02/AIML_Module_2_Lab2_Principal_Components_Analysis_%28PCA%29.ipynb) | Step-by-step Principal Components Analysis |
-| [Lab 3: Manifold Learning](Module-02/AIML_Module_2_Lab_3_Manifold_Learning_Methods.ipynb) | Non-linear dimensionality reduction & ISOMAP |
-| [Lab 4: t-SNE](Module-02/AIML_Module_2_Lab_4_t_SNE.ipynb) | t-Distributed Stochastic Neighbor Embedding |
-| [Project: Data Exploration](Module-02/STP_Project_Module_2.ipynb) | Acquisition, feature engineering & visualization |
+| Notebook | Topic | Colab |
+| :--- | :--- | :---: |
+| [Lab 1: Basic Plots](Module-02/AIML_Module_02_Lab_01_Basic_Plots.ipynb) | Exploratory data visualization | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-02/AIML_Module_02_Lab_01_Basic_Plots.ipynb) |
+| [Lab 2: PCA](Module-02/AIML_Module_2_Lab2_Principal_Components_Analysis_%28PCA%29.ipynb) | Step-by-step Principal Components Analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-02/AIML_Module_2_Lab2_Principal_Components_Analysis_%28PCA%29.ipynb) |
+| [Lab 3: Manifold Learning](Module-02/AIML_Module_2_Lab_3_Manifold_Learning_Methods.ipynb) | Non-linear dimensionality reduction & ISOMAP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-02/AIML_Module_2_Lab_3_Manifold_Learning_Methods.ipynb) |
+| [Lab 4: t-SNE](Module-02/AIML_Module_2_Lab_4_t_SNE.ipynb) | t-Distributed Stochastic Neighbor Embedding | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-02/AIML_Module_2_Lab_4_t_SNE.ipynb) |
+| [Project: Data Exploration](Module-02/STP_Project_Module_2.ipynb) | Acquisition, feature engineering & visualization | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-02/STP_Project_Module_2.ipynb) |
 
 </details>
 
 <details>
 <summary><strong>Module 3 — Classification & KNN</strong> (3 Labs, 1 Project)</summary>
 
-| Notebook | Topic |
-| :--- | :--- |
-| [Lab 1: Distance Metrics & KNN](Module-03/AIML_Module_3_Lab_1_Understanding_Distance_metrics_and_Introduction_to_KNN.ipynb) | Distance metrics and KNN fundamentals |
-| [Lab 2: KNN from Scratch](Module-03/STP_Module_3_Lab_2_Implementing_KNN_from_scratch_and_visualize_Algorithm_performance_by_Om_Kathalkar.ipynb) | Custom KNN & performance visualization |
-| [Lab 3: KNN Text Classification](Module-03/AIML_Module_3_Lab_3_Using_KNN_for_Text_Classification.ipynb) | Applying KNN to text data |
-| [Project: Diabetes Classification](Module-03/AIML_Training_Program_Module_3_project_.ipynb) | Binary classification, K-tuning & feature scaling |
+| Notebook | Topic | Colab |
+| :--- | :--- | :---: |
+| [Lab 1: Distance Metrics & KNN](Module-03/AIML_Module_3_Lab_1_Understanding_Distance_metrics_and_Introduction_to_KNN.ipynb) | Distance metrics and KNN fundamentals | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-03/AIML_Module_3_Lab_1_Understanding_Distance_metrics_and_Introduction_to_KNN.ipynb) |
+| [Lab 2: KNN from Scratch](Module-03/STP_Module_3_Lab_2_Implementing_KNN_from_scratch_and_visualize_Algorithm_performance_by_Om_Kathalkar.ipynb) | Custom KNN & performance visualization | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-03/STP_Module_3_Lab_2_Implementing_KNN_from_scratch_and_visualize_Algorithm_performance_by_Om_Kathalkar.ipynb) |
+| [Lab 3: KNN Text Classification](Module-03/AIML_Module_3_Lab_3_Using_KNN_for_Text_Classification.ipynb) | Applying KNN to text data | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-03/AIML_Module_3_Lab_3_Using_KNN_for_Text_Classification.ipynb) |
+| [Project: Diabetes Classification](Module-03/AIML_Training_Program_Module_3_project_.ipynb) | Binary classification, K-tuning & feature scaling | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-03/AIML_Training_Program_Module_3_project_.ipynb) |
 
 </details>
 
 <details>
 <summary><strong>Module 4 — Perceptron & Gradient Descent</strong> (3 Labs, 1 Project)</summary>
 
-| Notebook | Topic |
-| :--- | :--- |
-| [Lab 1: Perceptron](Module-04/STP_Module_4_Lab_1_Perceptron_and_Gradient_Descent_%281%29.ipynb) | Perceptron algorithm fundamentals |
-| [Lab 2: Intro to Gradient Descent](Module-04/AIML_Module_4_Lab_2_Introduction_to_Gradient_Descent.ipynb) | Overview and mechanics of gradient descent |
-| [Lab 3: Gradient Descent](Module-04/AIML__Module4_Lab_3_Gradient_Descent.ipynb) | Gradient-based optimization deep dive |
-| [Project: Linear Classifiers](Module-04/AIML_Module_4_Project.ipynb) | Linear classifiers and heuristic Perceptron |
+| Notebook | Topic | Colab |
+| :--- | :--- | :---: |
+| [Lab 1: Perceptron](Module-04/STP_Module_4_Lab_1_Perceptron_and_Gradient_Descent_%281%29.ipynb) | Perceptron algorithm fundamentals | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-04/STP_Module_4_Lab_1_Perceptron_and_Gradient_Descent_%281%29.ipynb) |
+| [Lab 2: Intro to Gradient Descent](Module-04/AIML_Module_4_Lab_2_Introduction_to_Gradient_Descent.ipynb) | Overview and mechanics of gradient descent | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-04/AIML_Module_4_Lab_2_Introduction_to_Gradient_Descent.ipynb) |
+| [Lab 3: Gradient Descent](Module-04/AIML__Module4_Lab_3_Gradient_Descent.ipynb) | Gradient-based optimization deep dive | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-04/AIML__Module4_Lab_3_Gradient_Descent.ipynb) |
+| [Project: Linear Classifiers](Module-04/AIML_Module_4_Project.ipynb) | Linear classifiers and heuristic Perceptron | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-04/AIML_Module_4_Project.ipynb) |
 
 </details>
 
 <details>
 <summary><strong>Module 5 — Regression, Loss Functions & Clustering</strong> (3 Labs, 1 Project)</summary>
 
-| Notebook | Topic |
-| :--- | :--- |
-| [Lab 1: Linear & Polynomial Regression](Module-05/AIML_Module_5_Lab_1_Linear_Regression%2C_MSE_and_Polynomial_Regression.ipynb) | Linear regression, MSE & polynomial fitting |
-| [Lab 2: Loss Functions](Module-05/AIML_Module_5_Lab_2_Loss_Functions.ipynb) | Comparing regression loss functions |
-| [Lab 3: Clustering](Module-05/AIML_Module_5_Lab_3_Clustering.ipynb) | Unsupervised clustering and K-Means |
-| [Project: COVID Regression](Module-05/AIML_Module_5_project.ipynb) | Regression analysis on a COVID dataset |
+| Notebook | Topic | Colab |
+| :--- | :--- | :---: |
+| [Lab 1: Linear & Polynomial Regression](Module-05/AIML_Module_5_Lab_1_Linear_Regression%2C_MSE_and_Polynomial_Regression.ipynb) | Linear regression, MSE & polynomial fitting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-05/AIML_Module_5_Lab_1_Linear_Regression%2C_MSE_and_Polynomial_Regression.ipynb) |
+| [Lab 2: Loss Functions](Module-05/AIML_Module_5_Lab_2_Loss_Functions.ipynb) | Comparing regression loss functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-05/AIML_Module_5_Lab_2_Loss_Functions.ipynb) |
+| [Lab 3: Clustering](Module-05/AIML_Module_5_Lab_3_Clustering.ipynb) | Unsupervised clustering and K-Means | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-05/AIML_Module_5_Lab_3_Clustering.ipynb) |
+| [Project: COVID Regression](Module-05/AIML_Module_5_project.ipynb) | Regression analysis on a COVID dataset | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-05/AIML_Module_5_project.ipynb) |
 
 </details>
 
 <details>
 <summary><strong>Module 6 — Neural Networks & Probabilistic ML</strong> (4 Labs, 1 Project)</summary>
 
-| Notebook | Topic |
-| :--- | :--- |
-| [Lab 1: Forward & Backprop](Module-06/AIML_Module_6_Lab_1.ipynb) | Forward and backward passes from scratch |
-| [Lab 2: Neural Network Breakdown](Module-06/AIML_Module_6_Lab_2.ipynb) | Neural network structure and components |
-| [Lab 3: Probabilistic ML & Conv Ops](Module-06/AIML_Module_6__Lab_3.ipynb) | Probabilistic models and convolutions |
-| [Lab 4: Mixture Models](Module-06/AIML_Feb_2026_Module_6__Lab_4.ipynb) | Bayesian ML and probabilistic mixture models |
-| [Project: COVID Regression](Module-06/AIM_Module_6_Project.ipynb) | Regression analysis on a COVID dataset |
+| Notebook | Topic | Colab |
+| :--- | :--- | :---: |
+| [Lab 1: Forward & Backprop](Module-06/AIML_Module_6_Lab_1.ipynb) | Forward and backward passes from scratch | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-06/AIML_Module_6_Lab_1.ipynb) |
+| [Lab 2: Neural Network Breakdown](Module-06/AIML_Module_6_Lab_2.ipynb) | Neural network structure and components | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-06/AIML_Module_6_Lab_2.ipynb) |
+| [Lab 3: Probabilistic ML & Conv Ops](Module-06/AIML_Module_6__Lab_3.ipynb) | Probabilistic models and convolutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-06/AIML_Module_6__Lab_3.ipynb) |
+| [Lab 4: Mixture Models](Module-06/AIML_Feb_2026_Module_6__Lab_4.ipynb) | Bayesian ML and probabilistic mixture models | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-06/AIML_Feb_2026_Module_6__Lab_4.ipynb) |
+| [Project: COVID Regression](Module-06/AIM_Module_6_Project.ipynb) | Regression analysis on a COVID dataset | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uddish-collab/aiml-foundations/blob/main/Module-06/AIM_Module_6_Project.ipynb) |
 
 </details>
 
@@ -104,7 +104,7 @@ Hands-on labs and projects from the 6-month **AI/ML Student Training Program (ST
 
 ## Quick Start
 
-Open any notebook directly in **Google Colab** using the badge at the top of each file, or run locally:
+Click any **Open in Colab** badge above to run a notebook in your browser, or run locally:
 
 ```bash
 git clone https://github.com/uddish-collab/aiml-foundations.git
